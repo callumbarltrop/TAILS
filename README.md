@@ -7,9 +7,9 @@ This repository contains the code required for implementing the threshold select
 
 The peaks over threshold approach, whereby a theoretically motivated distribution is fitted to the excesses of some high threshold, is the most common technique for assessing tail behaviour in environmental settings. Given any random variable X and a threshold u, the excess variable Y := (X - u | X > u) can be approximated by a *generalised Pareto distribution* (GPD) — so long as the threshold u is "sufficiently large". The GPD has the form:
 
-H(y; σ, ξ) = 1 - (1 + (ξ y) / σ)_+^(-1/ξ),    for y > 0, 
+$H(y; σ, ξ) = 1 - (1 + (ξ y) / σ)_+^(-1/ξ),    for y > 0, $
 
-where z_+ = max(0, z), σ > 0, and ξ denotes any real number. The parameters σ and ξ are referred to as the scale and shape parameters, respectively.
+where $z_+ = \max(0, z), σ > 0$, and $ξ$ denotes any real number. The parameters $σ$ and $ξ$ are referred to as the scale and shape parameters, respectively.
 
 The ambiguity of the statement "a sufficiently large threshold u" requires careful consideration. This is a problem that is commonly overlooked in many applications, and selecting a threshold u is entirely non-trivial. In particular, this selection represents a bias-variance trade-off: selecting a threshold too low will induce bias by including observations that do not represent tail behaviour, while extremely high thresholds will result in more variability due to lower sample sizes.
 
@@ -242,11 +242,11 @@ callum.murphy-barltrop[at]tu-dresden.de
 
 t.collings[at]fathom.global
 
-c.murphy4[at]lancaster.ac.uk
+murphyconor148[at]gmail.com
 
 ### References
 
-Murphy, C., Tawn, J. A., & Varty, Z. (2024). Automated threshold selection and associated inference uncertainty for univariate extremes. Technometrics, 1-10.
+Murphy, C., Tawn, J. A., & Varty, Z. (2025). Automated threshold selection and associated inference uncertainty for univariate extremes. Technometrics, 67(2), 215-224.
 
 Collings, T. P., Murphy-Barltrop, C. J., Murphy, C., Haigh, I. D., Bates, P. D., & Quinn, N. D. (2025). Automated tail-informed threshold selection for extreme coastal sea levels. EGUsphere, 2025, 1-20.
 
