@@ -7,7 +7,7 @@ This repository contains the code required for implementing the threshold select
 
 The peaks over threshold approach, whereby a theoretically motivated distribution is fitted to the excesses of some high threshold, is the most common technique for assessing tail behaviour in environmental settings. Given any random variable $X$ and a threshold $u$, the excess variable $Y := (X - u | X > u)$ can be approximated by a *generalised Pareto distribution* (GPD) — so long as the threshold u is "sufficiently large". The GPD has the form:
 
-$H(y; σ, ξ) = 1 - (1 + (ξ y) / σ)_+^(-1/ξ)$,    for $y > 0$, 
+$H(y; σ, ξ) = 1 - (1 + (ξ y) / σ)_+^{(-1/ξ)}$,    for $y > 0$, 
 
 where $z_+ = \max(0, z), σ > 0$, and $ξ$ denotes any real number. The parameters $σ$ and $ξ$ are referred to as the scale and shape parameters, respectively.
 
